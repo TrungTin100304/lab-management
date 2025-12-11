@@ -1,0 +1,9 @@
+
+
+spring:
+  application:
+    name: warehouse-service
+
+
+  profiles:
+        active: ${SPRING_PROFILES_ACTIVE:prod}
